@@ -9,4 +9,4 @@
 3. Output files are created in the same directory where the input file (.png) was.
 
 # Limitations
-- The height and width of the image should be less than 255 pixels. This can be bypassed by editing the source code, but processing large images is really slow
+- The height and width of the image should be less than 256 pixels. This can be bypassed by editing the source code, but processing large images is really slow
